@@ -1,0 +1,5 @@
+101,Smartphone,699.99
+102,Laptop,1199.99
+103,Tablet,499.99
+104,Headphones,199.99
+105,Smartwatch,299.99

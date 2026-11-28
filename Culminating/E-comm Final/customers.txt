@@ -1,0 +1,6 @@
+CUST1234,John Doe,johndoe@example.com
+CUST5678,Jane Smith,janesmith@example.com
+CUST2043,Aarna,aan@gmail.com
+CUST4687,REza,reza@gai.com
+CUST2336,aan,aan@gmail.com
+CUST4280,aan,aan@gmail
