@@ -1,0 +1,16 @@
+101,Smartphone,699.99,7
+102,Laptop,1199.99,-1
+103,Tablet,499.99,10
+104,Headphones,199.99,10
+105,Smartwatch,299.99,10
+201,Phone Case,15.99,6
+202,Screen Cleaner,5.99,10
+203,Charger,20.99,10
+204,Wireless Mouse,25.49,-3
+205,Keyboard,30.99,5
+206,HDMI Cable,12.99,10
+207,USB Hub,18.49,10
+208,Power Bank,25.99,10
+209,Earbuds,29.99,10
+210,Smartwatch Band,14.99,10
+211,Screen Protector,9.99,10

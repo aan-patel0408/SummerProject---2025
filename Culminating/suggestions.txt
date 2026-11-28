@@ -1,0 +1,11 @@
+101,201,Phone Case,15.99
+101,202,Screen Cleaner,5.99
+101,203,Charger,20.99
+102,204,Wireless Mouse,25.49
+102,205,Keyboard,30.99
+103,206,HDMI Cable,12.99
+103,207,USB Hub,18.49
+104,208,Power Bank,25.99
+104,209,Earbuds,29.99
+105,210,Smartwatch Band,14.99
+105,211,Screen Protector,9.99
